@@ -1,0 +1,136 @@
+{
+  "status_analysis": {
+    "headers": [
+      "Current Status",
+      "Delay by 1 Day",
+      "Delay by 2 Days",
+      "Delay by 3 Days",
+      "Delay by 4 Days",
+      "Delay by >= 5 Days",
+      "Grand Total"
+    ],
+    "data": [
+      {
+        "status": "In transit",
+        "delay_by_1_day": null,
+        "delay_by_2_days": null,
+        "delay_by_3_days": null,
+        "delay_by_4_days": null,
+        "delay_by_5_plus_days": null,
+        "grand_total": 0
+      },
+      {
+        "status": "CCF - HOLD",
+        "delay_by_1_day": null,
+        "delay_by_2_days": null,
+        "delay_by_3_days": null,
+        "delay_by_4_days": null,
+        "delay_by_5_plus_days": null,
+        "grand_total": 0
+      },
+      {
+        "status": "Out for Delivery",
+        "delay_by_1_day": null,
+        "delay_by_2_days": null,
+        "delay_by_3_days": null,
+        "delay_by_4_days": null,
+        "delay_by_5_plus_days": null,
+        "grand_total": 0
+      },
+      {
+        "status": "Delay due to road conditions",
+        "delay_by_1_day": null,
+        "delay_by_2_days": null,
+        "delay_by_3_days": null,
+        "delay_by_4_days": null,
+        "delay_by_5_plus_days": null,
+        "grand_total": 0
+      },
+      {
+        "status": "LOST",
+        "delay_by_1_day": null,
+        "delay_by_2_days": null,
+        "delay_by_3_days": null,
+        "delay_by_4_days": null,
+        "delay_by_5_plus_days": 2,
+        "grand_total": 2
+      },
+      {
+        "status": "Service issue - Leh",
+        "delay_by_1_day": null,
+        "delay_by_2_days": null,
+        "delay_by_3_days": null,
+        "delay_by_4_days": null,
+        "delay_by_5_plus_days": null,
+        "grand_total": 0
+      },
+      {
+        "status": "Attempted Short - Refused",
+        "delay_by_1_day": null,
+        "delay_by_2_days": null,
+        "delay_by_3_days": null,
+        "delay_by_4_days": null,
+        "delay_by_5_plus_days": null,
+        "grand_total": 0
+      },
+      {
+        "status": "Delivered",
+        "delay_by_1_day": 8,
+        "delay_by_2_days": null,
+        "delay_by_3_days": 3,
+        "delay_by_4_days": 1,
+        "delay_by_5_plus_days": 16,
+        "grand_total": 28
+      }
+    ],
+    "totals": {
+      "status": "Grand Total",
+      "delay_by_1_day": 8,
+      "delay_by_2_days": null,
+      "delay_by_3_days": 3,
+      "delay_by_4_days": 1,
+      "delay_by_5_plus_days": 18,
+      "grand_total": 30
+    },
+    "html_table": "<HTML table - 5604 chars>"
+  },
+  "lsp_analysis": {
+    "headers": [
+      "LSP Name",
+      "Delay by 1 Day",
+      "Delay by 2 Days",
+      "Delay by 3 Days",
+      "Delay by 4 Days",
+      "Delay by >= 5 Days",
+      "Grand Total"
+    ],
+    "data": [
+      {
+        "lsp_name": "Safexpress Private Limited",
+        "delay_by_1_day": 8,
+        "delay_by_2_days": null,
+        "delay_by_3_days": 3,
+        "delay_by_4_days": 1,
+        "delay_by_5_plus_days": 18,
+        "grand_total": 30
+      }
+    ],
+    "totals": {
+      "lsp_name": "Grand Total",
+      "delay_by_1_day": 8,
+      "delay_by_2_days": null,
+      "delay_by_3_days": 3,
+      "delay_by_4_days": 1,
+      "delay_by_5_plus_days": 18,
+      "grand_total": 30
+    },
+    "html_table": "<HTML table - 2066 chars>"
+  },
+  "dashboard_html": "<HTML content - 32393 chars>",
+  "summary_stats": {
+    "total_shipments": 30,
+    "total_delayed": 30,
+    "analysis_date": "2025-12-31 15:31:57"
+  },
+  "dashboard_url": "https://drive.google.com/file/d/1p-qQgnPaT-gkPo5GV4yAZWQpccPiJEEb/view?usp=sharing"
+}

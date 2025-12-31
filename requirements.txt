@@ -1,0 +1,25 @@
+# Web Framework
+fastapi
+uvicorn[standard]
+
+# Data Processing
+pandas
+openpyxl
+
+# HTTP Clients
+aiohttp
+requests
+
+# Data Validation
+pydantic
+
+# File Upload Support
+python-multipart
+
+# Claude AI Agent (Optional - for smart summaries)
+anthropic
+
+# Google Drive Integration (OAuth2)
+google-api-python-client
+google-auth
+google-auth-oauthlib
